@@ -4,7 +4,7 @@ My Name is MANISH BARUI
 A Student of JALPAIGURI ZILLA SCHOOL
 
 Visit My Portfolio Website:
-https://manishbarui.website/
+https://manishbarui.in/
 <!--
 **manishbarui/manishbarui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile. 
 --> 
